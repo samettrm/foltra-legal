@@ -30,12 +30,14 @@
 <body>
 
 <h1>Foltra — Gizlilik Politikası</h1>
-<p class="meta">Yürürlük tarihi: 9 Ekim 2026 · Sürüm 1.2</p>
+<p class="meta">Yürürlük tarihi: 11 Ekim 2026 · Sürüm 1.3</p>
 
 <p><strong>Özet:</strong> Instagram şifrenizi yalnızca Instagram’ın kendi sayfasına girersiniz;
 Foltra şifrenizi görmez ve saklamaz. Takipçi ve takip listeleriniz yalnızca cihazınızda tutulur,
 sunucularımıza gönderilmez. Ücretsiz kullanımda Google AdMob aracılığıyla reklam gösterilir; Foltra
-Pro’da reklam yoktur. Instagram bilgileriniz ve listeleriniz reklam hizmetine gönderilmez.</p>
+Pro’da reklam yoktur. Instagram bilgileriniz ve listeleriniz reklam hizmetine gönderilmez.
+Uygulamanın nasıl kullanıldığını anlamak için sınırlı bir kullanım ölçümü yaparız (7. madde); bu
+ölçüm Instagram bilgilerinizi ve listelerinizi içermez.</p>
 
 <h2>1. Kim olduğumuz</h2>
 <p>Foltra, BUSATER YAZILIM A.Ş. tarafından geliştirilen bağımsız bir takip listesi analiz ve
@@ -70,7 +72,11 @@ ve aynı hesapla giriş yaptığınız başka bir cihazda geri getirmek için ku
 <ul>
   <li>E-posta adresiniz ve adınız yalnızca hesabınızı uygulama içinde göstermek için işlenir ve
   <strong>cihazınızın güvenli deposunda</strong> (iOS’ta Anahtar Zinciri, Android’de şifreli
-  depolama) saklanır; sunucularımıza gönderilmez.</li>
+  depolama) saklanır.</li>
+  <li>Girişten hemen sonra, Apple ya da Google’ın verdiği kimlik doğrulama jetonu girişin gerçek
+  olduğunu doğrulamak için bir kez sunucumuza gönderilir. Jeton ve içindeki e-posta adresi
+  sunucumuzda <strong>saklanmaz</strong>; yalnızca hesap kimliğinizden türetilmiş tek yönlü bir
+  özet tutulur (7. madde).</li>
   <li>Apple veya Google’ın hesabınız için ürettiği hesap kimliği, satın almanızı hesabınızla
   eşleştirmek için 5. maddede anlatılan hizmete gönderilir.</li>
   <li>Bu bilgiler reklam veya izleme amacıyla kullanılmaz, reklam hizmetine gönderilmez ve
@@ -87,12 +93,33 @@ hesabınıza bağlamak için RevenueCat, Inc. hizmetini kullanırız. Bu hizmet 
 ve bir uygulama kullanıcı kimliğini işler: giriş yaptığınızda bu kimlik Apple veya Google hesap
 kimliğinizden oluşturulur; giriş yapmadan önce rastgele üretilmiş bir kimliktir. E-posta
 adresiniz, adınız, Instagram kullanıcı adınız ve listeleriniz bu hizmete gönderilmez.</p>
+<p>RevenueCat, satın alma olaylarını (ürün, tutar, mağazanın bildirdiği ülke, işlem türü) satış
+istatistikleri için sunucumuza da iletir. Bu kayıtlar hesap kimliğinizin kendisiyle değil, ondan
+türetilmiş tek yönlü bir özetle tutulur.</p>
 
 <h2>6. Bildirimler</h2>
 <p>Zamanlayıcı özelliğini açarsanız uygulama size hatırlatma bildirimi gösterebilir. Bu bildirimler
 cihazınızda yerel olarak oluşturulur; bildirim göndermek için sunucu kullanılmaz.</p>
 
-<h2>7. Reklamlar</h2>
+<h2>7. Kullanım ölçümü</h2>
+<p>Uygulamanın kaç kez kurulduğunu, hangi ülkelerde kullanıldığını ve hangi adımlarda sorun
+yaşandığını anlamak için sınırlı bir kullanım ölçümü yaparız. Bu ölçüm kendi sunucumuza
+(Cloudflare altyapısında çalışır) gönderilir; üçüncü taraf bir analiz hizmeti kullanılmaz.</p>
+<ul>
+  <li><strong>Gönderilenler:</strong> rastgele üretilmiş bir kurulum kimliği; platform, işletim
+  sistemi ve uygulama sürümü, cihaz türü (telefon ya da tablet), cihazın bölge ve dil ayarı; şu
+  olayların gerçekleştiği bilgisi: ilk açılış, giriş, Instagram hesabının bağlanması, taramanın ve
+  temizliğin tamamlanması, satın alma ekranının görülmesi ve satın alma adımları.</li>
+  <li>Giriş yaptıysanız, aynı kişinin birden çok cihazı tek sayılsın diye hesap kimliğinizden
+  türetilmiş tek yönlü bir özet de gönderilir (hesap kimliğinin kendisi değil).</li>
+  <li>Bağlantınızın geldiği ülke, isteğin IP adresinden ülke kodu olarak türetilir; IP adresi
+  kaydedilmez.</li>
+  <li><strong>Gönderilmeyenler:</strong> Instagram kullanıcı adınız, takipçi ve takip listeleriniz,
+  bu listelerdeki sayılar, şifreniz, oturum bilgileriniz, e-posta adresiniz ve adınız.</li>
+  <li>Bu veriler reklam ya da izleme için kullanılmaz, reklam hizmetine gönderilmez ve satılmaz.</li>
+</ul>
+
+<h2>8. Reklamlar</h2>
 <p>Foltra’nın ücretsiz kullanımında Google AdMob (Google Ireland Limited / Google LLC) aracılığıyla
 reklam gösterilir. Foltra Pro’da reklam gösterilmez ve reklam hizmeti çalıştırılmaz.</p>
 <ul>
@@ -111,36 +138,40 @@ reklam gösterilir. Foltra Pro’da reklam gösterilmez ve reklam hizmeti çalı
 </ul>
 <p>Verilerinizi veri aracılarına satmayız.</p>
 
-<h2>8. Verilerinizi silme</h2>
+<h2>9. Verilerinizi silme</h2>
 <ul>
   <li><strong>Uygulama içinden:</strong> Ayarlar → Hesaplar → “Bağlantıyı Kaldır” → “Bu hesaba
   ait tüm yerel verileri sil” seçeneği o hesaba ait bütün kayıtları cihazınızdan kalıcı olarak siler.</li>
-  <li><strong>Giriş hesabı:</strong> Ayarlar → Hesap → “Hesabımı sil” (ya da “Çıkış yap”)
-  e-posta adresinizi, adınızı ve hesap kimliğinizi cihazdan siler.</li>
-  <li><strong>Satın alma kaydı:</strong> RevenueCat’te hesap kimliğinizle eşleşen satın alma
-  kaydının silinmesini talep etmek için 11. maddedeki adrese yazabilirsiniz.</li>
+  <li><strong>Giriş hesabı:</strong> Ayarlar → Hesap → “Hesabımı sil” e-posta adresinizi,
+  adınızı ve hesap kimliğinizi cihazdan siler ve bu hesaba ait kullanım ölçümü kayıtlarını
+  sunucumuzdan kaldırır. “Çıkış yap” yalnızca cihazdaki hesap bilgisini siler.</li>
+  <li><strong>Satın alma kaydı:</strong> RevenueCat’te ve sunucumuzda hesap kimliğinizle (ya da
+  özetiyle) eşleşen satın alma kaydının silinmesini talep etmek için 12. maddedeki adrese
+  yazabilirsiniz.</li>
   <li>Uygulamayı kaldırmak, cihazdaki bütün Foltra verilerini siler.</li>
 </ul>
 
-<h2>9. Çocuklar</h2>
+<h2>10. Çocuklar</h2>
 <p>Foltra 13 yaşından küçükler için tasarlanmamıştır.</p>
 
-<h2>10. Değişiklikler</h2>
+<h2>11. Değişiklikler</h2>
 <p>Bu politikayı güncellersek yürürlük tarihini değiştirir ve önemli değişiklikleri uygulama
 içinde duyururuz.</p>
 
-<h2>11. İletişim</h2>
+<h2>12. İletişim</h2>
 <p>Sorularınız için: <a href="mailto:bsdigitalapp+foltra@gmail.com">bsdigitalapp+foltra@gmail.com</a></p>
 
 <hr>
 
 <h1>Foltra — Privacy Policy</h1>
-<p class="meta">Effective date: 9 October 2026 · Version 1.2</p>
+<p class="meta">Effective date: 11 October 2026 · Version 1.3</p>
 
 <p><strong>Summary:</strong> You enter your Instagram password only on Instagram’s own page;
 Foltra never sees or stores it. Your follower and following lists stay on your device and are not
 sent to our servers. The free version shows ads through Google AdMob; Foltra Pro has no ads. Your
-Instagram details and lists are not sent to the advertising service.</p>
+Instagram details and lists are not sent to the advertising service. To understand how the app is
+used we collect limited usage measurement (section 7); it does not include your Instagram details
+or lists.</p>
 
 <h2>1. Who we are</h2>
 <p>Foltra is an independent tool for analysing and tidying a following list, developed by BUSATER
@@ -175,7 +206,11 @@ bring it back on another device where you sign in with the same account.</p>
 <ul>
   <li>Your email address and name are processed only to show your account inside the app and are
   stored in <strong>your device’s secure storage</strong> (Keychain on iOS, encrypted storage on
-  Android); they are not sent to our servers.</li>
+  Android).</li>
+  <li>Right after you sign in, the identity token issued by Apple or Google is sent to our server
+  once, to verify that the sign-in is genuine. The token and the email address inside it are
+  <strong>not stored</strong> on our server; only a one-way digest derived from your account
+  identifier is kept (section 7).</li>
   <li>The account identifier that Apple or Google issues for your account is sent to the service
   described in section 5, to match your purchase to your account.</li>
   <li>This information is not used for advertising or tracking, is not sent to the advertising
@@ -192,12 +227,35 @@ to link it to your account. That service processes purchase records and an app u
 once you sign in, the identifier is derived from your Apple or Google account identifier; before
 you sign in, it is randomly generated. Your email address, name, Instagram username and lists are
 not sent to it.</p>
+<p>RevenueCat also forwards purchase events (product, amount, the country reported by the store,
+transaction type) to our server for sales statistics. These records are kept under a one-way
+digest derived from your account identifier, not the identifier itself.</p>
 
 <h2>6. Notifications</h2>
 <p>If you turn on the scheduler, the app may show reminder notifications. These are created locally
 on your device; no server is used to send them.</p>
 
-<h2>7. Ads</h2>
+<h2>7. Usage measurement</h2>
+<p>To understand how many times the app is installed, in which countries it is used and where
+people run into problems, we collect limited usage measurement. It is sent to our own server
+(running on Cloudflare); no third-party analytics service is used.</p>
+<ul>
+  <li><strong>What is sent:</strong> a randomly generated installation identifier; platform,
+  operating system and app version, device type (phone or tablet), the device’s region and
+  language setting; and the fact that these events happened: first open, sign-in, connecting an
+  Instagram account, finishing a scan or a cleanup, viewing the purchase screen and the purchase
+  steps.</li>
+  <li>If you are signed in, a one-way digest derived from your account identifier (not the
+  identifier itself) is also sent, so that several devices of the same person are counted once.</li>
+  <li>The country your connection comes from is derived from the request’s IP address as a country
+  code; the IP address is not recorded.</li>
+  <li><strong>What is not sent:</strong> your Instagram username, your follower and following
+  lists, the numbers in those lists, your password, your session, your email address and name.</li>
+  <li>This data is not used for advertising or tracking, is not sent to the advertising service
+  and is not sold.</li>
+</ul>
+
+<h2>8. Ads</h2>
 <p>The free version of Foltra shows ads through Google AdMob (Google Ireland Limited / Google LLC).
 Foltra Pro shows no ads and does not run the advertising service.</p>
 <ul>
@@ -215,25 +273,28 @@ Foltra Pro shows no ads and does not run the advertising service.</p>
 </ul>
 <p>We do not sell your data to data brokers.</p>
 
-<h2>8. Deleting your data</h2>
+<h2>9. Deleting your data</h2>
 <ul>
   <li><strong>In the app:</strong> Settings → Accounts → “Disconnect” → “Delete all local data
   for this account” permanently removes every record for that account from your device.</li>
-  <li><strong>Sign-in account:</strong> Settings → Account → “Delete my account” (or “Sign out”)
-  removes your email address, name and account identifier from the device.</li>
+  <li><strong>Sign-in account:</strong> Settings → Account → “Delete my account” removes your
+  email address, name and account identifier from the device and removes this account’s usage
+  measurement records from our server. “Sign out” only removes the account details from the
+  device.</li>
   <li><strong>Purchase record:</strong> to request deletion of the purchase record that RevenueCat
-  holds under your account identifier, write to the address in section 11.</li>
+  and our server hold under your account identifier (or its digest), write to the address in
+  section 12.</li>
   <li>Uninstalling the app deletes all Foltra data on the device.</li>
 </ul>
 
-<h2>9. Children</h2>
+<h2>10. Children</h2>
 <p>Foltra is not intended for children under 13.</p>
 
-<h2>10. Changes</h2>
+<h2>11. Changes</h2>
 <p>If we update this policy we will change the effective date and announce material changes in the
 app.</p>
 
-<h2>11. Contact</h2>
+<h2>12. Contact</h2>
 <p>Questions: <a href="mailto:bsdigitalapp+foltra@gmail.com">bsdigitalapp+foltra@gmail.com</a></p>
 
 </body>
